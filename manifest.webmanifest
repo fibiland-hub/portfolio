@@ -21,5 +21,20 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
+  ],
+  "description": "안서현 프로젝트 포트폴리오 · 지도, 검색, 실습 체험",
+  "shortcuts": [
+    {
+      "name": "뉴스 자동화 알림",
+      "url": "./?project=1"
+    },
+    {
+      "name": "일정공부 앱",
+      "url": "./?project=2"
+    },
+    {
+      "name": "API 앱",
+      "url": "./?project=4"
+    }
   ]
 }
