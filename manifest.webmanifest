@@ -22,8 +22,12 @@
       "purpose": "any maskable"
     }
   ],
-  "description": "안서현 프로젝트 포트폴리오 · 지도, 검색, 실습 체험",
+  "description": "안서현 프로젝트 포트폴리오 및 개인 작업실",
   "shortcuts": [
+    {
+      "name": "프로젝트 작업실",
+      "url": "./#workspace"
+    },
     {
       "name": "뉴스 자동화 알림",
       "url": "./?project=1"
